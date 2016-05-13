@@ -6,4 +6,4 @@ The [MyCyFAPP project](http://www.mycyfapp.eu/en/) is concerned with helping peo
 [Chapter 3](chapter-3)  
 [Chapter 4](chapter-4)  
 [Chapter 5](chapter-5)  
-[Chapter 6](chapter-6)  
+[Libraries](Libraries)  
