@@ -5,12 +5,13 @@
 ##Project description##
 The [MyCyFAPP project](http://www.mycyfapp.eu/en/) is concerned with helping people who suffer from cystic fibrosis. This piece of software is the backend of a suite intended to help people remember taking their medicine, as well as allowing parents or guardians to overview this process. This server was made for the course IT2901 at [NTNU](http://www.ntnu.no) for the Norwegian research organisation [SINTEF](http://www.sintef.no).
 
-[Chapter 1: Setting up](1. Setting up)  
+[Chapter 1: Setting Up](1. Setting up)  
 [Chapter 2: User Guide](2. User Guide)  
-[Chapter 3: Architecture](3. Architecture)  
-[Chapter 4: Testing](4. Testing)  
-[Chapter 5: Expansion possibilities](5. Expansion possibilities)  
-[Chatper 6: Libraries and frameworks](6. Libraries and frameworks)
+[Chapter 3: REST and Conceptual Design](3. Rest and conceptual design)
+[Chapter 4: MVC and Architecture](4. MVC and architecture)  
+[Chapter 5: Testing](5. Testing)  
+[Chapter 6: Expansion possibilities](6. Expansion possibilities)  
+[Chapter 7: Libraries and frameworks](7. Libraries and frameworks)
 
 ###Collaborators###
 
