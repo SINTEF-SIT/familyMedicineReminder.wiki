@@ -9,7 +9,7 @@ The [MyCyFAPP project](http://www.mycyfapp.eu/en/) is concerned with helping peo
 [Chapter 2: User Guide](2. User Guide)   
 [Chapter 3: REST and Conceptual Design](3. Rest and Conceptual Design)   
 [Chapter 4: MVC and Architecture](4. MVC and Architecture)   
-[Chapter 5: Testing](5. Testing)   
+[Chapter 5: Authentication and Access Control](5. Authentication and Access Control)   
 [Chapter 6: Expansion Possibilities](6. Expansion Possibilities)   
 [Chapter 7: Libraries and Frameworks](7. Libraries and Frameworks)   
 
@@ -23,4 +23,17 @@ The [MyCyFAPP project](http://www.mycyfapp.eu/en/) is concerned with helping peo
 * Eirik Vikanes
 
 ###License###
-This project is licensed with the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0)
+    This project is licensed under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0)
+    Copyright 2016 SINTEF
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. 
+    See the License for the specific language governing permissions and
+    limitations under the License.
