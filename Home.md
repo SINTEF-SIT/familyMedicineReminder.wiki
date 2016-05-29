@@ -23,7 +23,8 @@ The [MyCyFAPP project](http://www.mycyfapp.eu/en/) is concerned with helping peo
 * Eirik Vikanes
 
 ###License###
-    This project is licensed under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0)
+This project is licensed under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0):
+
     Copyright 2016 SINTEF
 
     Licensed under the Apache License, Version 2.0 (the "License");
