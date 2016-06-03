@@ -14,13 +14,13 @@ The [MyCyFAPP project](http://www.mycyfapp.eu/en/) is concerned with helping peo
 [Chapter 7: Libraries and Frameworks](7. Libraries and Frameworks)   
 
 ###Collaborators###
-
-* Nikolai Hegelstad
-* Martin Dørum
-* Hanna Sollie Storaker
-* Sondre Hjetland
-* Sondre Widmark
 * Eirik Vikanes
+* Martin Dørum
+* Sondre Hjetland
+* Nikolai Hegelstad
+* Hanna Sollie Storaker
+* Sondre Johan Widmark
+
 
 ###License###
 This project is licensed under the [Apache 2.0 License](http://www.apache.org/licenses/LICENSE-2.0):
